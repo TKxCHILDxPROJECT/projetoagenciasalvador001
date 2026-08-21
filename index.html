@@ -6,16 +6,33 @@
     <title>site 0.1</title>
 </head>
 <style>
+
+    html{
+    scroll-behavior: smooth;
+    }
     h1 {
         font-size: 25px;
+        color: #1c0ee7;
     }
 
-    h1 {
-      color: #1c0ee7; /* Azul */
+    h1{
+        margin-top: 40px;
+        margin-bottom: 50px;
+
     }
 
     h2{
         font-size: 17px;
+    }
+
+    h2{
+        margin-top: 50px;
+        margin-bottom: 50px;
+    }
+
+    h3, h4{
+        margin-top: 60px;
+        margin-bottom: 20px;
     }
     p{
         font-size: 13px;
@@ -23,20 +40,37 @@
     h4{
         font-size: 19px;
     }
+    html 
+
+    nav a{
+       margin: 0 10px;
+    }
+
+    nav a{
+        margin-bottom: 45px;
+    }
 
 </style>
 
 <body>
+
+    
+            <a href="index.html">Home</a> |
+            <a href="#praias">Praias</a> |
+            <a href="#atracoes">Atrações</a> |
+            <a href="#galeria">Fotos</a> |
+            <a href="pagina2.html">Página 2</a> |
+
     
 
-    <h1>Pontos Turisticos</h1>
+    <h1>Pontos Turisticos de Salvador</h1>
     <hr>
 
     <h2>MELHORES PONTOS TURISTICOS DE SALVADOR</h2>
     <p>Embarque em uma jornada inesquecível pelo coração da Bahia: explore praias paradisíacas de águas mornas, encante-se com a riqueza histórica do Centro Histórico e sinta a energia vibrante que só Salvador sabe oferecer.</p>
     <p> Descubra o mundo através de experiências inesquecíveis: conectamos você aos destinos mais fascinantes, revelando segredos locais e pontos turísticos imperdíveis para transformar cada viagem no seu próximo grande capítulo.</p>
 
-    <h3>Melhores praias</h3>
+    <h3 id="praias">Melhores praias</h3>
     <ul>
         <li>Praia do Porto da Barra</li>
         <li>Praia do Farol da Barra</li>
@@ -47,7 +81,7 @@
 
     <p>praias com conforto e comida boa par agradas a todos os paladares</p>
 
-    <h4>Atrações</h4>
+    <h4 id="atracoes">Atrações</h4>
     <ol>
         <li>Pelourinho</li>
         <li>Igreja e Convento de São Francisco - Ordem Primeira</li>
@@ -56,7 +90,7 @@
         <li>MAM Museu De Arte Moderna Da Bahia</li>
     </ol>
 
-        <p>Veja algumas dos prontos mais visitados:</p>
+        <p id="galeria">Veja algumas dos prontos mais visitados:</p>
 
         <img src="imagens/images.jpg" alt="barra"width="350px">
         <img src="imagens/passeio-panoramico-pela-cidade-de-salvador-turismo-interno.jpg" alt="barra"width="350px">
